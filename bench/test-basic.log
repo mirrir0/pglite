@@ -1,0 +1,224 @@
+
+> @electric-sql/pglite@0.6.3 test:basic /Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite
+> pnpm test:clean && vitest tests/*.test.js tests/*.test.ts tests/**/*.test.js tests/**/*.test.ts
+
+
+> @electric-sql/pglite@0.6.3 test:clean /Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite
+> rm -rf ./pgdata-test
+
+Testing types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.
+
+ RUN  v2.1.2 /Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite
+
+ ✓ |pglite| tests/types.test.ts  (39 tests) 4ms
+ ✓ |pglite| tests/fts.english.test.js  (2 tests) 5495ms
+ ✓ |pglite| tests/file-times.test.ts  (4 tests) 11316ms
+ ✓ |pglite| tests/memfs-frontend.test.ts  (2 tests) 6195ms
+ ✓ |pglite| tests/pglite-node-postgres.test.ts  (6 tests) 13651ms
+ ✓ |pglite| tests/notify.test.ts  (5 tests) 16275ms
+ ✓ |pglite| tests/contrib/pgcrypto.test.ts  (13 tests) 17078ms
+ ✓ |pglite| tests/fts.simple.test.js  (2 tests) 4339ms
+ ✓ |pglite| tests/user.test.ts  (3 tests) 12831ms
+ ✓ |pglite| tests/describe-query.test.ts  (8 tests) 22381ms
+ ✓ |pglite| tests/templating.test.js  (8 tests) 7ms
+ ✓ |pglite| tests/exec-protocol.test.ts  (5 tests) 4508ms
+ ✓ |pglite| tests/triggers.test.js  (4 tests) 11808ms
+ ✓ |pglite| tests/sequence-restart.test.ts  (6 tests) 25411ms
+ ✓ |pglite| tests/contrib/pg_trgm.test.js  (2 tests) 6098ms
+ ✓ |pglite| tests/dump.test.ts  (4 tests) 17880ms
+ ✓ |pglite| tests/sync-to-fs.test.ts  (6 tests) 17183ms
+ ✓ |pglite| tests/live.test.ts  (54 tests) 61305ms
+ ✓ |pglite| tests/extended-query-error.test.ts  (16 tests) 40905ms
+ ✓ |pglite| tests/format.test.js  (6 tests) 3635ms
+ ✓ |pglite| tests/contrib/amcheck.test.js  (1 test) 3857ms
+ ✓ |pglite| tests/message-context-leak.test.ts  (2 tests) 7625ms
+ ✓ |pglite| tests/array-types.test.ts  (3 tests) 8720ms
+ ✓ |pglite| tests/largeobjects.test.js  (2 tests | 1 skipped) 3874ms
+ ✓ |pglite| tests/contrib/intarray.test.js  (1 test) 3887ms
+ ✓ |pglite| tests/drop-database.test.ts  (3 tests) 9726ms
+ ✓ |pglite| tests/xml.test.ts  (3 tests) 4679ms
+ ✓ |pglite| tests/utils.test.ts  (3 tests) 108ms
+ ✓ |pglite| tests/contrib/moddatetime.test.ts  (1 test) 5297ms
+ ✓ |pglite| tests/clone.test.ts  (3 tests | 1 skipped) 7207ms
+ ✓ |pglite| tests/contrib/pg_stat_statements.test.ts  (2 tests) 8197ms
+ ✓ |pglite| tests/contrib/uuid_ossp.test.ts  (7 tests) 8823ms
+ ✓ |pglite| tests/plpgsql.test.js  (3 tests) 4951ms
+ ✓ |pglite| tests/contrib/tablefunc.test.js  (1 test) 3230ms
+ ✓ |pglite| tests/contrib/earthdistance.test.js  (1 test) 3275ms
+ ✓ |pglite| tests/contrib/ltree.test.js  (1 test) 3303ms
+ ✓ |pglite| tests/contrib/bloom.test.js  (1 test) 5753ms
+ ✓ |pglite| tests/initdb-fs-option.test.ts  (1 test) 5622ms
+ ✓ |pglite| tests/contrib/pg_visibility.test.js  (1 test) 6024ms
+ ✓ |pglite| tests/contrib/file_fdw.test.ts  (2 tests) 8584ms
+stdout | tests/instantiation.test.ts > instantiation > should apply options when the data dir is undefined
+pglite: no db in filesystem, running initdb
+
+ ✓ |pglite| tests/initdb-timezone.test.ts  (1 test) 4321ms
+ ✓ |pglite| tests/contrib/dict_xsyn.test.ts  (1 test) 4356ms
+stderr | tests/instantiation.test.ts > instantiation > should apply options when the data dir is undefined
+2026-12-17 17:17:40.036 GMT [42] LOG:  skipping missing configuration file "/pglite/data/postgresql.auto.conf"
+2026-12-17 17:17:40.055 GMT [42] LOG:  skipping missing configuration file "/pglite/data/postgresql.auto.conf"
+2026-12-17 17:17:42.074 UTC [42] NOTICE:  database system was shut down at 2026-12-17 17:17:41 UTC
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  checkpoint record is at 0/016ECDA0
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  redo record is at 0/016ECDA0; shutdown true
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  next transaction ID: 662; next OID: 12838
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  next MultiXactId: 1; next MultiXactOffset: 1
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  oldest unfrozen transaction ID: 654, in database 1
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  oldest MultiXactId: 1, in database 1
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  commit timestamp Xid oldest/newest: 0/0
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  transaction ID wrap limit is 2147484301, limited by database with OID 1
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  MultiXactId wrap limit is 2147483648, limited by database with OID 1
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  starting up replication slots
+2026-12-17 17:17:42.074 UTC [42] DEBUG:  xmin required by slots: data 0, catalog 0
+2026-12-17 17:17:42.077 UTC [42] DEBUG:  MultiXactId wrap limit is 2147483648, limited by database with OID 1
+2026-12-17 17:17:42.084 UTC [42] LOG:  connection ready: setup total=850843062083.000 ms, fork=0.000 ms, authentication=0.000 ms
+
+stdout | tests/instantiation.test.ts > instantiation > should apply options when the data dir is undefined
+initdb:  calling initdb.main with [
+  '--allow-group-access',
+  '--encoding',
+  'UTF8',
+  '--locale=C.UTF-8',
+  '--locale-provider=libc',
+  '--auth=trust'
+]
+initdb:  initdb: firstArg /pglite/bin/postgres
+initdb:  executing pg main with [ '-V' ]
+initdb:  0
+initdb:  initdbout The files belonging to this database system will be owned by user "postgres".
+initdb:  initdbout This user must also own the server process.
+initdb:  initdbout 
+initdb:  initdbout The database cluster will be initialized with this locale configuration:
+initdb:  initdbout   locale provider:   libc
+initdb:  initdbout   LC_COLLATE:  C
+initdb:  initdbout   LC_CTYPE:    C.UTF-8
+initdb:  initdbout   LC_MESSAGES: C
+initdb:  initdbout   LC_MONETARY: C
+initdb:  initdbout   LC_NUMERIC:  C
+initdb:  initdbout   LC_TIME:     C
+initdb:  initdbout The default text search configuration will be set to "english".
+initdb:  initdbout 
+initdb:  initdbout Data page checksums are enabled.
+initdb:  initdbout 
+initdb:  initdbout fixing permissions on existing directory /pglite/data ... ok
+initdb:  initdbout creating subdirectories ... ok
+initdb:  initdbout selecting dynamic shared memory implementation ... posix
+initdb:  initdb: firstArg /pglite/bin/postgres
+initdb:  executing pg main with [
+  '--check',
+  '-F',
+  '-c',
+  'log_checkpoints=false',
+  '-c',
+  'max_connections=100',
+  '-c',
+  'autovacuum_worker_slots=16',
+  '-c',
+  'shared_buffers=1000',
+  '-c',
+  'dynamic_shared_memory_type=posix'
+]
+initdb:  0
+initdb:  initdbout selecting default "max_connections" ... 100
+initdb:  initdb: firstArg /pglite/bin/postgres
+initdb:  executing pg main with [
+  '--check',
+  '-F',
+  '-c',
+  'log_checkpoints=false',
+  '-c',
+  'max_connections=100',
+  '-c',
+  'autovacuum_worker_slots=16',
+  '-c',
+  'shared_buffers=16384',
+  '-c',
+  'dynamic_shared_memory_type=posix'
+]
+initdb:  0
+initdb:  initdbout selecting default "shared_buffers" ... 128MB
+initdb:  initdbout selecting default time zone ... UTC
+initdb:  initdbout creating configuration files ... ok
+initdb:  initdb: firstArg /pglite/bin/postgres
+initdb:  executing pg main with [
+  '--boot',
+  '-F',
+  '-c',
+  'log_checkpoints=false',
+  '-X',
+  '16777216',
+  '-k'
+]
+initdb:  0
+initdb:  initdbout running bootstrap script ... ok
+initdb:  initdb: firstArg /pglite/bin/postgres
+initdb:  executing pg main with [
+  '--single',
+  '-F',
+  '-O',
+  '-j',
+  '-c',
+  'search_path=pg_catalog',
+  '-c',
+  'exit_on_error=true',
+  '-c',
+  'log_checkpoints=false',
+  'template1'
+]
+pclose_fn 169739904
+initdb:  0
+initdb:  initdbout performing post-bootstrap initialization ... ok
+initdb:  initdbout syncing data to disk ... ok
+initdb:  initdbout 
+initdb:  initdbout Success. You can now start the database server using:
+initdb:  initdbout 
+initdb:  initdbout     /pglite/bin/pg_ctl -D /pglite/data -l logfile start
+initdb:  initdbout 
+ExitStatus {
+  name: 'ExitStatus',
+  message: 'Program terminated with exit(0)',
+  status: 0
+}
+
+PostgreSQL stand-alone backend 19.0
+runQuery 
+      SELECT b.oid, b.typarray
+      FROM pg_catalog.pg_type a
+      LEFT JOIN pg_catalog.pg_type b ON b.oid = a.typelem
+      WHERE a.typcategory = 'A'
+      GROUP BY b.oid, b.typarray
+      ORDER BY b.oid
+     [] undefined
+
+ ✓ |pglite| tests/instantiation.test.ts  (7 tests) 14870ms
+ ✓ |pglite| tests/contrib/btree_gin.test.js  (1 test) 4676ms
+ ✓ |pglite| tests/contrib/btree_gist.test.js  (1 test) 4800ms
+ ✓ |pglite| tests/basic.test.ts  (76 tests) 97599ms
+ ✓ |pglite| tests/contrib/pg_buffercache.test.js  (1 test) 4222ms
+ ✓ |pglite| tests/contrib/pg_walinspect.test.js  (1 test) 4399ms
+ ✓ |pglite| tests/contrib/lo.test.js  (1 test) 4209ms
+ ✓ |pglite| tests/contrib/pageinspect.test.js  (1 test) 4289ms
+ ✓ |pglite| tests/contrib/isn.test.js  (1 test) 4251ms
+ ✓ |pglite| tests/contrib/citext.test.js  (1 test) 3869ms
+ ✓ |pglite| tests/contrib/hstore.test.js  (1 test) 3929ms
+ ✓ |pglite| tests/contrib/pg_freespacemap.test.ts  (1 test) 4044ms
+ ✓ |pglite| tests/query-sizes.test.ts  (27 tests) 93061ms
+ ✓ |pglite| tests/contrib/dict_int.test.js  (1 test) 4136ms
+ ✓ |pglite| tests/contrib/auto_explain.test.js  (1 test) 4193ms
+ ✓ |pglite| tests/contrib/cube.test.js  (1 test) 4217ms
+ ✓ |pglite| tests/array-parser.test.ts  (1 test) 2ms
+ ✓ |pglite| tests/contrib/tsm_system_rows.test.js  (1 test) 3686ms
+ ✓ |pglite| tests/contrib/tsm_system_time.test.js  (1 test) 3902ms
+ ✓ |pglite| tests/contrib/tcn.test.js  (1 test) 3796ms
+ ✓ |pglite| tests/contrib/fuzzystrmatch.test.js  (1 test) 3877ms
+ ✓ |pglite| tests/contrib/seg.test.js  (1 test) 3849ms
+ ✓ |pglite| tests/contrib/pg_surgery.test.js  (1 test) 3788ms
+ ✓ |pglite| tests/contrib/unaccent.test.js  (1 test) 3885ms
+
+ Test Files  66 passed (66)
+      Tests  368 passed | 2 skipped (370)
+Type Errors  no errors
+   Start at  10:16:05
+   Duration  110.18s (transform 1.51s, setup 0ms, collect 8.26s, tests 707.27s, environment 9ms, prepare 4.16s)
+

@@ -1,0 +1,4 @@
+
+> @electric-sql/pglite@0.6.3 typecheck /Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite
+> tsc --noEmit
+

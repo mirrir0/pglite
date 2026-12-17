@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "node": "v26.2.0",
+    "platform": "darwin/arm64",
+    "cpus": 8,
+    "rows": 100000,
+    "ops": 100000,
+    "rounds": 5,
+    "seed": 305419896,
+    "mix": "80/15/5",
+    "baseline": "/tmp/pglite-063-upstream/package/dist/index.js",
+    "fixed": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js"
+  },
+  "rounds": [
+    {
+      "engine": "baseline",
+      "module": "/tmp/pglite-063-upstream/package/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 642.1,
+      "seedMs": 140.8,
+      "mixedMs": 4428.89,
+      "opsPerSec": 22579.04,
+      "avgMs": 0.0443,
+      "p50Ms": 0.0419,
+      "p95Ms": 0.0493,
+      "p99Ms": 0.0648,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 913.4,
+      "round": 1
+    },
+    {
+      "engine": "fixed",
+      "module": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 637.4,
+      "seedMs": 142.5,
+      "mixedMs": 4296.33,
+      "opsPerSec": 23275.69,
+      "avgMs": 0.043,
+      "p50Ms": 0.0407,
+      "p95Ms": 0.0485,
+      "p99Ms": 0.0606,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 884.5,
+      "round": 1
+    },
+    {
+      "engine": "fixed",
+      "module": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 623.3,
+      "seedMs": 141.6,
+      "mixedMs": 4445.62,
+      "opsPerSec": 22494.04,
+      "avgMs": 0.0445,
+      "p50Ms": 0.0421,
+      "p95Ms": 0.0503,
+      "p99Ms": 0.0663,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 883,
+      "round": 2
+    },
+    {
+      "engine": "baseline",
+      "module": "/tmp/pglite-063-upstream/package/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 619.1,
+      "seedMs": 145.1,
+      "mixedMs": 4275.9,
+      "opsPerSec": 23386.9,
+      "avgMs": 0.0428,
+      "p50Ms": 0.0408,
+      "p95Ms": 0.0476,
+      "p99Ms": 0.0585,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 897.1,
+      "round": 2
+    },
+    {
+      "engine": "baseline",
+      "module": "/tmp/pglite-063-upstream/package/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 652.8,
+      "seedMs": 149.9,
+      "mixedMs": 4450.9,
+      "opsPerSec": 22467.38,
+      "avgMs": 0.0445,
+      "p50Ms": 0.042,
+      "p95Ms": 0.0504,
+      "p99Ms": 0.0667,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 893,
+      "round": 3
+    },
+    {
+      "engine": "fixed",
+      "module": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 627.7,
+      "seedMs": 144.3,
+      "mixedMs": 4264.39,
+      "opsPerSec": 23450,
+      "avgMs": 0.0426,
+      "p50Ms": 0.0405,
+      "p95Ms": 0.0475,
+      "p99Ms": 0.0591,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 913.6,
+      "round": 3
+    },
+    {
+      "engine": "fixed",
+      "module": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 635.7,
+      "seedMs": 147.1,
+      "mixedMs": 4464.83,
+      "opsPerSec": 22397.28,
+      "avgMs": 0.0446,
+      "p50Ms": 0.0413,
+      "p95Ms": 0.0499,
+      "p99Ms": 0.0702,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 396.1,
+      "round": 4
+    },
+    {
+      "engine": "baseline",
+      "module": "/tmp/pglite-063-upstream/package/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 714.4,
+      "seedMs": 159.5,
+      "mixedMs": 4462.32,
+      "opsPerSec": 22409.88,
+      "avgMs": 0.0446,
+      "p50Ms": 0.042,
+      "p95Ms": 0.05,
+      "p99Ms": 0.0682,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 814.6,
+      "round": 4
+    },
+    {
+      "engine": "baseline",
+      "module": "/tmp/pglite-063-upstream/package/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 639.1,
+      "seedMs": 148,
+      "mixedMs": 4537.95,
+      "opsPerSec": 22036.37,
+      "avgMs": 0.0454,
+      "p50Ms": 0.0417,
+      "p95Ms": 0.0503,
+      "p99Ms": 0.0755,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 787.8,
+      "round": 5
+    },
+    {
+      "engine": "fixed",
+      "module": "/Users/orchid/mirrir/code/remote/github.com/electric-sql/pglite/packages/pglite/dist/index.js",
+      "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "rows": 100000,
+      "ops": 100000,
+      "createMs": 802.5,
+      "seedMs": 155.1,
+      "mixedMs": 4952.74,
+      "opsPerSec": 20190.83,
+      "avgMs": 0.0495,
+      "p50Ms": 0.0431,
+      "p95Ms": 0.0559,
+      "p99Ms": 0.1634,
+      "reads": 79943,
+      "updates": 15043,
+      "inserts": 5014,
+      "errors": 0,
+      "firstError": null,
+      "checksumOk": true,
+      "rssMb": 557.7,
+      "round": 5
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "rounds": 5,
+      "opsPerSec": {
+        "median": 22467.38,
+        "ci95": 435.67,
+        "mean": 22575.91
+      },
+      "mixedMs": {
+        "median": 4450.9,
+        "ci95": 84.16,
+        "mean": 4431.19
+      },
+      "avgMs": {
+        "median": 0.0445,
+        "ci95": 0.0008,
+        "mean": 0.0443
+      },
+      "p50Ms": {
+        "median": 0.0419,
+        "ci95": 0.0004,
+        "mean": 0.0417
+      },
+      "p95Ms": {
+        "median": 0.05,
+        "ci95": 0.001,
+        "mean": 0.0495
+      },
+      "p99Ms": {
+        "median": 0.0667,
+        "ci95": 0.0054,
+        "mean": 0.0667
+      },
+      "createMs": {
+        "median": 642.1,
+        "ci95": 31.7,
+        "mean": 653.5
+      },
+      "seedMs": {
+        "median": 148,
+        "ci95": 6.1,
+        "mean": 148.7
+      },
+      "rssMb": {
+        "median": 893,
+        "ci95": 49.2,
+        "mean": 861.2
+      },
+      "errors": 0,
+      "checksumAllOk": true
+    },
+    "fixed": {
+      "rounds": 5,
+      "opsPerSec": {
+        "median": 22494.04,
+        "ci95": 1138.76,
+        "mean": 22361.57
+      },
+      "mixedMs": {
+        "median": 4445.62,
+        "ci95": 242.04,
+        "mean": 4484.78
+      },
+      "avgMs": {
+        "median": 0.0445,
+        "ci95": 0.0024,
+        "mean": 0.0448
+      },
+      "p50Ms": {
+        "median": 0.0413,
+        "ci95": 0.0009,
+        "mean": 0.0415
+      },
+      "p95Ms": {
+        "median": 0.0499,
+        "ci95": 0.0029,
+        "mean": 0.0504
+      },
+      "p99Ms": {
+        "median": 0.0663,
+        "ci95": 0.0391,
+        "mean": 0.0839
+      },
+      "createMs": {
+        "median": 635.7,
+        "ci95": 67.4,
+        "mean": 665.3
+      },
+      "seedMs": {
+        "median": 144.3,
+        "ci95": 4.8,
+        "mean": 146.1
+      },
+      "rssMb": {
+        "median": 883,
+        "ci95": 206.6,
+        "mean": 727
+      },
+      "errors": 0,
+      "checksumAllOk": true
+    },
+    "speedup": 1.0012,
+    "speedupPct": 0.12,
+    "mixedMsReductionPct": 0.12
+  },
+  "parseOnly": {
+    "small": {
+      "cols": 2,
+      "rows": 1,
+      "runs": 5,
+      "baseline": {
+        "callsPerSec": {
+          "median": 3596739.53,
+          "ci95": 76752.25,
+          "mean": 3598013.75
+        },
+        "usPerCall": {
+          "median": 0.278,
+          "ci95": 0.006,
+          "mean": 0.2781
+        },
+        "rowsPerSec": {
+          "median": 3596739.53,
+          "ci95": 76752.25,
+          "mean": 3598013.75
+        }
+      },
+      "fixed": {
+        "callsPerSec": {
+          "median": 5000401.03,
+          "ci95": 163440.98,
+          "mean": 4949549.83
+        },
+        "usPerCall": {
+          "median": 0.2,
+          "ci95": 0.007,
+          "mean": 0.2023
+        },
+        "rowsPerSec": {
+          "median": 5000401.03,
+          "ci95": 163440.98,
+          "mean": 4949549.83
+        }
+      },
+      "speedup": 1.39,
+      "speedupPct": 39.03
+    },
+    "wide": {
+      "cols": 20,
+      "rows": 1,
+      "runs": 5,
+      "baseline": {
+        "callsPerSec": {
+          "median": 711699.45,
+          "ci95": 18474.96,
+          "mean": 716370.55
+        },
+        "usPerCall": {
+          "median": 1.4051,
+          "ci95": 0.0361,
+          "mean": 1.3969
+        },
+        "rowsPerSec": {
+          "median": 711699.45,
+          "ci95": 18474.96,
+          "mean": 716370.55
+        }
+      },
+      "fixed": {
+        "callsPerSec": {
+          "median": 1293103.45,
+          "ci95": 19652.75,
+          "mean": 1302877.59
+        },
+        "usPerCall": {
+          "median": 0.7733,
+          "ci95": 0.0115,
+          "mean": 0.7677
+        },
+        "rowsPerSec": {
+          "median": 1293103.45,
+          "ci95": 19652.75,
+          "mean": 1302877.59
+        }
+      },
+      "speedup": 1.817,
+      "speedupPct": 81.69
+    },
+    "many-rows": {
+      "cols": 2,
+      "rows": 100,
+      "runs": 5,
+      "baseline": {
+        "callsPerSec": {
+          "median": 71228.31,
+          "ci95": 1301.12,
+          "mean": 71409.93
+        },
+        "usPerCall": {
+          "median": 14.0394,
+          "ci95": 0.254,
+          "mean": 14.0085
+        },
+        "rowsPerSec": {
+          "median": 7122831.13,
+          "ci95": 130112.17,
+          "mean": 7140992.8
+        }
+      },
+      "fixed": {
+        "callsPerSec": {
+          "median": 153974.14,
+          "ci95": 2497.02,
+          "mean": 154508.47
+        },
+        "usPerCall": {
+          "median": 6.4946,
+          "ci95": 0.1044,
+          "mean": 6.4739
+        },
+        "rowsPerSec": {
+          "median": 15397414.19,
+          "ci95": 249701.81,
+          "mean": 15450846.57
+        }
+      },
+      "speedup": 2.162,
+      "speedupPct": 116.17
+    }
+  }
+}

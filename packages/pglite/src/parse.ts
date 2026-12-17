@@ -23,6 +23,9 @@ export function parseResults(
   let affectedRows = 0
 
   const queryParsers = options?.parsers
+  const parsers = queryParsers
+    ? { ...defaultParsers, ...queryParsers }
+    : defaultParsers
 
   messages.forEach((message) => {
     switch (message.name) {
@@ -37,34 +40,33 @@ export function parseResults(
       case 'dataRow': {
         if (!currentResultSet) break
         const msg = message as DataRowMessage
+        const fields = currentResultSet.fields
+        const rowFields = msg.fields
+        const fieldCount = rowFields.length
+
         if (options?.rowMode === 'array') {
-          currentResultSet.rows.push(
-            msg.fields.map((field, i) => {
-              const type = currentResultSet!.fields[i].dataTypeID
-              return parseType(
-                field,
-                type,
-                queryParsers?.[type] ? queryParsers : defaultParsers,
-              )
-            }),
-          )
+          const row = new Array(fieldCount)
+          for (let i = 0; i < fieldCount; i++) {
+            const type = fields[i].dataTypeID
+            row[i] = parseType(
+              rowFields[i],
+              type,
+              queryParsers?.[type] ? queryParsers : parsers,
+            )
+          }
+          currentResultSet.rows.push(row)
         } else {
           // rowMode === "object"
-          currentResultSet.rows.push(
-            Object.fromEntries(
-              msg.fields.map((field, i) => {
-                const type = currentResultSet!.fields[i].dataTypeID
-                return [
-                  currentResultSet!.fields[i].name,
-                  parseType(
-                    field,
-                    type,
-                    queryParsers?.[type] ? queryParsers : defaultParsers,
-                  ),
-                ]
-              }),
-            ),
-          )
+          const row: Record<string, any> = {}
+          for (let i = 0; i < fieldCount; i++) {
+            const type = fields[i].dataTypeID
+            row[fields[i].name] = parseType(
+              rowFields[i],
+              type,
+              queryParsers?.[type] ? queryParsers : parsers,
+            )
+          }
+          currentResultSet.rows.push(row)
         }
         break
       }
